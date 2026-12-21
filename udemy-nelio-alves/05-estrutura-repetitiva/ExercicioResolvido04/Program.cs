@@ -5,7 +5,7 @@ Entrada
 O arquivo de entrada contém dois valores inteiros.
 
 Saída
-O programa deve imprimir um valor inteiro. Este valor é a soma dos valores ímpares que estão entre os valores fornecidos na entrada que 
+O programa deve imprimir um valor inteiro. Este valor é a soma dos valores ímpares que estão entre os valores fornecidos na entrada que
 deverá caber em um inteiro.
 */
 
@@ -22,21 +22,21 @@ namespace ExercicioResolvido04
             x = int.Parse(Console.ReadLine());
             y = int.Parse(Console.ReadLine());
 
-            if (x < y) 
+            if (x < y)
             {
                 min = x;
                 max = y;
             }
-            else 
+            else
             {
                 min = y;
                 max = x;
             }
 
             soma = 0;
-            for (int i = min + 1; i < max; i++) 
+            for (int i = min + 1; i < max; i++)
             {
-                if (i % 2 != 0) 
+                if (i % 2 != 0)
                 {
                     soma = soma + i;
                 }
